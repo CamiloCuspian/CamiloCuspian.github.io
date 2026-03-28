@@ -1,0 +1,31 @@
+title: "Camilo Cuspian"
+description: "Desarrollador web especializado en Jekyll, Shopify y posicionamiento SEO. Construyo sitios rápidos, optimizados y listos para crecer en buscadores."
+url: "https://camilocuspian.com"
+baseurl: ""
+
+# Datos de contacto
+email: cuspianhuertas@gmail.com
+phone: "3165695773"
+whatsapp: "573165695773"
+
+# Redes sociales
+github: "https://github.com/CamiloCuspian"
+linkedin: "https://www.linkedin.com/in/juan-camilo-cuspian/"
+
+# Configuración
+lang: es
+timezone: America/Bogota
+encoding: utf-8
+
+# Plugins
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Excluir del build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules
+  - .gitignore

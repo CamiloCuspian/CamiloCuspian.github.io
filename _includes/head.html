@@ -1,0 +1,53 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} — Desarrollo Web & SEO{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | truncate: 160 }}">
+
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta name="robots" content="{{ page.robots | default: 'index, follow' }}">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }} — Desarrollo Web & SEO{% endif %}">
+  <meta property="og:description" content="{{ page.description | default: site.description | truncate: 160 }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:locale" content="es_CO">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ site.title }} — Desarrollo Web & SEO">
+  <meta name="twitter:description" content="{{ site.description | truncate: 160 }}">
+
+  <!-- CSS -->
+  <link rel="preload" href="{{ '/assets/css/style.css' | relative_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}"></noscript>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "{{ site.title }}",
+    "jobTitle": "Desarrollador Web & Consultor SEO",
+    "url": "{{ site.url }}",
+    "email": "{{ site.email }}",
+    "telephone": "{{ site.phone }}",
+    "sameAs": [
+      "{{ site.github }}",
+      "{{ site.linkedin }}"
+    ],
+    "knowsAbout": ["Jekyll", "Shopify", "SEO", "React", "Vue", "Astro", "Liquid"]
+  }
+  </script>
+
+  {% seo %}
+</head>
